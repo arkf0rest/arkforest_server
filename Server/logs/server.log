@@ -1,0 +1,6 @@
+2026-01-06 10:59:37,564 | INFO | /update_galaxy | token=VALID | message=Galaxy data received
+2026-01-06 10:59:37,597 | INFO | /update_galaxy | token=VALID | message=Galaxy data received
+2026-01-06 10:59:37,597 | INFO | /update_galaxy | token=VALID | message=Galaxy data received
+2026-01-06 11:18:30,589 | INFO | /notify | discord_id=707613346345648190 | token=VALID | message=⚠️ Une attaque est en cours. | fleet=[{'id': 48, 'nombre': 3}, {'id': 43, 'nombre': 2}]
+2026-01-06 11:43:20,419 | INFO | /notify | discord_id=707613346345648190 | token=VALID | message=⚠️ Une attaque est en cours. | fleet=[{'id': 48, 'nombre': 3}]
+2026-01-06 11:43:47,343 | INFO | /notify | discord_id=707613346345648190 | token=VALID | message=⚠️ Une attaque est en cours. | fleet=[{'id': 43, 'nombre': 2}]
